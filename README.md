@@ -1,2 +1,3 @@
 # packet-tracer-networking-lab
-## NetworkTopology![SOHONetworkDiagram](network-topology.png)
+## Network Topology
+![SOHO Network Diagram](network-topology.png)
