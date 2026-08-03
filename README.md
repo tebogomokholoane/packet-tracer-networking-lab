@@ -10,3 +10,7 @@ VLAN 30 - CS/Reception '192.168.1.128/25 Green section.
 1 Router
 3 Wireless Access Points
 PCs, Laptops, Smartphones
+
+## Connectivity Test
+Verified inter-VLAN routing. All devices can ping each other with 0% loss.
+![Ping Test Results](ping-test.png)
